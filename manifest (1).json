@@ -1,0 +1,12 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "samchanne-ctrl.github",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "samchanne-ctrl.github",
+  "start_url": "/",
+  "theme_color": "#ffffff",
+  "id": "samchanne "
+}
