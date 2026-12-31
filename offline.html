@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#1e3a5f">
+  <title>ऑफलाइन - चन्ने वंशावळ</title>
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192x192.png">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Noto Sans Devanagari', 'Nirmala UI', 'Mangal', system-ui, -apple-system, sans-serif;
+      background: #f4f6f9;
+      color: #1e293b;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      background: #ffffff;
+      max-width: 460px;
+      width: 100%;
+      border-radius: 16px;
+      border: 1px solid #dbe2ec;
+      border-top: 5px solid #d89b2b;
+      padding: 32px 28px;
+      text-align: center;
+      box-shadow: 0 10px 28px rgba(15, 34, 58, 0.08);
+    }
+    .badge {
+      width: 72px;
+      height: 72px;
+      margin: 0 auto 18px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, #1e3a5f, #0f223a);
+      border: 2px solid #d89b2b;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #f6cf74;
+      font-size: 32px;
+      font-weight: 700;
+    }
+    h1 { font-size: 22px; color: #1e3a5f; margin-bottom: 10px; }
+    p { font-size: 15px; line-height: 1.6; color: #475569; margin-bottom: 14px; }
+    .en { font-size: 13px; color: #64748b; }
+    .actions { display: flex; gap: 10px; justify-content: center; margin-top: 22px; flex-wrap: wrap; }
+    button, a.btn {
+      display: inline-block;
+      padding: 11px 20px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .primary { background: #1e3a5f; color: #ffffff; }
+    .secondary { background: #f1f5f9; color: #1e3a5f; border: 1px solid #cbd5e1; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="badge" aria-hidden="true">च</div>
+    <h1>तुम्ही सध्या ऑफलाइन आहात</h1>
+    <p>इंटरनेट कनेक्शन उपलब्ध नसल्यामुळे नवीन पृष्ठ लोड होऊ शकले नाही. तुम्ही मुख्य वंशावळ पृष्ठ उघडून सेव्ह केलेला डेटा पाहू शकता.</p>
+    <p class="en">You are currently offline. Open the main app to view your saved family tree data, or retry once connected.</p>
+    <div class="actions">
+      <button type="button" class="primary" onclick="location.reload()">पुन्हा प्रयत्न करा (Retry)</button>
+      <a class="btn secondary" href="./">मुख्य पृष्ठ (Home)</a>
+    </div>
+  </main>
+</body>
+</html>
